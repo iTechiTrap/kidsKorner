@@ -1,72 +1,95 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "KidSports",
+  "theme": "almond",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#ef7025",
+    "light": "#eec9bc",
+    "dark": "#4fa1ab"
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "pages": [
+    "tabs": [
       {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "getting-started/download-and-install",
+              "getting-started/create-account",
+              "getting-started/choose-your-role"
+            ]
+          },
+          {
+            "group": "For Parents",
+            "pages": [
+              "parents/browse-activities",
+              "parents/map-view",
+              "parents/add-child-profile",
+              "parents/register-for-activity",
+              "parents/manage-registrations"
+            ]
+          },
+          {
+            "group": "For Coordinators",
+            "pages": [
+              "coordinators/coordinator-overview",
+              "coordinators/create-activity",
+              "coordinators/manage-roster",
+              "coordinators/communicate-with-families"
+            ]
+          },
+          {
+            "group": "Account & Settings",
+            "pages": [
+              "account/profile-settings",
+              "account/notifications",
+              "account/payments"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Help",
+        "groups": [
+          {
+            "group": "FAQ",
+            "pages": [
+              "help/parents-faq",
+              "help/coordinators-faq"
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "pages": [
+              "help/account-issues",
+              "help/registration-issues",
+              "help/contact-support"
+            ]
+          }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    ]
   },
   "navbar": {
     "links": [
       {
         "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "mailto:support@kidsports.app"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Download the App",
+      "href": "https://kidsports.app/download"
     }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "x": "https://x.com/kidsportsapp",
+      "instagram": "https://instagram.com/kidsportsapp"
     }
   }
 }

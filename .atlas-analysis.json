@@ -1,0 +1,99 @@
+{
+  "projectType": "saas",
+  "projectName": "KidSports",
+  "projectDescription": "A mobile app that helps parents discover and register their children for local youth sports and activities, while giving coordinators tools to create, manage, and promote their programs.",
+  "theme": "almond",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "getting-started/download-and-install",
+              "getting-started/create-account",
+              "getting-started/choose-your-role"
+            ]
+          },
+          {
+            "group": "For Parents",
+            "pages": [
+              "parents/browse-activities",
+              "parents/map-view",
+              "parents/add-child-profile",
+              "parents/register-for-activity",
+              "parents/manage-registrations"
+            ]
+          },
+          {
+            "group": "For Coordinators",
+            "pages": [
+              "coordinators/coordinator-overview",
+              "coordinators/create-activity",
+              "coordinators/manage-roster",
+              "coordinators/communicate-with-families"
+            ]
+          },
+          {
+            "group": "Account & Settings",
+            "pages": [
+              "account/profile-settings",
+              "account/notifications",
+              "account/payments"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Help",
+        "groups": [
+          {
+            "group": "FAQ",
+            "pages": [
+              "help/parents-faq",
+              "help/coordinators-faq"
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "pages": [
+              "help/account-issues",
+              "help/registration-issues",
+              "help/contact-support"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Browse activities by sport category or location on an interactive map",
+    "Tap any map location to see a list of nearby activities",
+    "Parent account: add child profiles and register for multiple activities",
+    "Coordinator account: create and manage activity listings with age group, schedule, location, and cost",
+    "In-app roster management for coordinators",
+    "Direct messaging between coordinators and registered families",
+    "Notification alerts for schedule changes, registration confirmations, and deadlines",
+    "Secure in-app payment processing for activity fees",
+    "Role-based sign-up flow: Parent or Coordinator"
+  ],
+  "publicApiSurface": [
+    "POST /auth/register — create a parent or coordinator account",
+    "POST /auth/login — authenticate and receive a session token",
+    "GET /activities — list activities with filters (sport, location, age group)",
+    "GET /activities/:id — get activity details",
+    "POST /activities — coordinator: create a new activity",
+    "PUT /activities/:id — coordinator: update activity details",
+    "POST /activities/:id/register — parent: register a child for an activity",
+    "DELETE /activities/:id/register/:childId — parent: cancel a registration",
+    "GET /children — list child profiles for the authenticated parent",
+    "POST /children — add a child profile",
+    "GET /coordinator/activities — list activities owned by the coordinator",
+    "GET /coordinator/activities/:id/roster — get registered participants"
+  ]
+}
